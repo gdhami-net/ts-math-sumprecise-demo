@@ -12,7 +12,7 @@ It runs on fixed lists and on 5,000 invoices made with a fixed random seed,
 natively in four browsers and with core-js on Node, and it type-checks the
 call with TypeScript 6.0 and 7.1.
 
-Companion to the post "Add up prices in TypeScript without the stray cents,
+Companion to the post "Add up prices in TypeScript with fewer stray cents,
 using Math.sumPrecise" on gdhami.net.
 
 ## What it proves
@@ -154,7 +154,7 @@ Node v26.12.1 + core-js: reduce 3.24 ms, sumPrecise 220.31 ms, 68.0x
 Chromium 160.0.8195.19 native: reduce 1.80 ms, sumPrecise 14.60 ms, 8.1x
 ```
 
-Native, about 3 ns a number. core-js, about 70 times slower than `reduce`,
+Native, about 3 ns a number. core-js, 70 to 110 times slower than `reduce` from run to run,
 about 2 microseconds for a 50-line invoice. The browser's `reduce` timing
 jumps around (timer resolution in the headless shell); trust the order of
 magnitude only.
